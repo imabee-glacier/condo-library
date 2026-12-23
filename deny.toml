@@ -28,3 +28,13 @@ private = { ignore = true }
 crate = "condo-library"
 expression = "LicenseRef-condo-library-unlicensed"
 license-files = []
+
+[advisories]
+ignore = []
+
+[bans]
+multiple-versions = "warn"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
